@@ -38,4 +38,4 @@ Este projeto foi construído com foco na aplicação de boas práticas de progra
 
 1. Faça o clone do repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/AtivoFlow.git](https://github.com/SEU_USUARIO/AtivoFlow.git)
+       git clone https://github.com/Gudereck/AtivoFlow.git
