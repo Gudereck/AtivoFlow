@@ -1,5 +1,6 @@
 # 🛠️ AtivoFlow - Gestão de Ativos e Chamados de TI
 
+![CI/CD](https://github.com/Gudereck/AtivoFlow/actions/workflows/ci-cd.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-21-orange.svg)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.x-brightgreen.svg)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-blue.svg)
